@@ -1,0 +1,14 @@
+# Assumptions and decisions
+- The pitch deck is supplied separately by the project owner, so none is included.
+- `ChangeNotifier`/`InheritedNotifier` and the built-in Router API replace Riverpod and GoRouter to keep dependencies few.
+- Flutter 3.50.1 stable; Android application ID `com.aashasaathi.app`.
+- Elders are addressed as "amma", "appa" or by name. Grammar in Hindi follows the chosen style; some other replies use feminine forms and need native-speaker review.
+- Interface and replies use one selected language; input may be mixed.
+- One elder per device.
+- Dose window defaults: confirm from 60 minutes early; repeat after 10; missed after 120.
+- Emergency question 30 s; countdown 10 s.
+- "Missed medicine" demo uses a clearly named demo dose with simulated times through the real state machine.
+- Finishing manual setup turns Demo Mode off; external actions stay simulated.
+- Message text and conversation text are not stored by default.
+- Readings are short excerpts with original explanations; no audio is bundled.
+- GitHub Pages is the suggested host. Nothing was deployed or pushed.

@@ -1,0 +1,21 @@
+:root{--bg:#FFF8EC;--ink:#1B1B1F;--primary:#C2410C;--good:#1B7F3B;--danger:#B91C1C;--calm:#1E3A8A;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:28px/1.35 system-ui,'Noto Sans','Noto Sans Devanagari','Noto Sans Telugu',sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:var(--calm);color:#fff}
+#logo{font-weight:800;user-select:none;-webkit-user-select:none}#chip{font-size:18px;background:#fff;color:var(--calm);border-radius:20px;padding:2px 12px}
+#demoBanner{background:#FDE68A;font-size:18px;text-align:center;padding:4px;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:16px}.screen{display:none}.screen.active{display:block}
+#caption{min-height:200px;font-size:34px;font-weight:700;background:var(--card);border:4px solid var(--ink);border-radius:20px;padding:20px;margin-bottom:20px}
+#mic{display:block;margin:0 auto;width:140px;height:140px;border-radius:50%;border:6px solid var(--ink);background:var(--primary);color:#fff;font-size:64px}
+#mic.on{background:var(--good);animation:p 1.2s infinite}@keyframes p{50%{box-shadow:0 0 0 24px #1b7f3b44}}
+#status{text-align:center;font-size:24px;min-height:36px;margin:8px 0}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{font:inherit;font-weight:700;min-height:72px;border-radius:16px;border:4px solid var(--ink);background:#fff;color:var(--ink);padding:8px 14px}
+button.primary{background:var(--calm);color:#fff;width:100%;margin-top:12px}button.sos{background:var(--danger);color:#fff}button.back{margin-bottom:12px}
+textarea,input,select{width:100%;font:inherit;font-size:26px;border:3px solid var(--ink);border-radius:12px;padding:8px;background:#fff}label{font-size:22px;font-weight:700;display:block;margin-top:10px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:16px;padding:14px;margin:12px 0}
+.log{list-style:none;padding:0;font-size:20px}.log li{border-bottom:2px solid #0002;padding:6px 0}
+#medlist li{display:flex;justify-content:space-between;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:12px;margin:8px 0}
+.taken{color:var(--good)}.missed{color:var(--danger)}.bad{background:#FEE2E2;border:4px solid var(--danger);border-radius:16px;padding:14px}.ok{background:#DCFCE7;border:4px solid var(--good);border-radius:16px;padding:14px}
+#count{font-size:56px;font-weight:900;color:var(--danger);text-align:center;margin:20px 0}
+#demo{position:fixed;inset:auto 0 0 0;max-height:60vh;overflow:auto;background:#111;color:#fff;padding:10px;font-size:16px;z-index:9}
+#demo button{min-height:44px;font-size:16px;margin:3px;border-width:2px}#demoClose{position:absolute;right:8px;top:8px;min-height:36px}

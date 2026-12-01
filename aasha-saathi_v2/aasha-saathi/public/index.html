@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aasha Saathi</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div id="logo">🙏 Aasha Saathi</div><div id="chip"></div></header>
+<div id="demoBanner" data-i="demoMode"></div>
+<main>
+<section id="home" class="screen active">
+  <div id="caption" aria-live="polite"></div>
+  <button id="mic" aria-label="Speak">🎤</button>
+  <div id="status"></div>
+  <div id="player"></div>
+  <nav><button data-go="medicine" data-i="navMed"></button><button data-go="scam" data-i="navScam"></button><button class="sos" data-go="emergency" data-i="navSos"></button><button data-go="guardian" data-i="navFam"></button></nav>
+</section>
+<section id="medicine" class="screen"><button class="back" data-go="home" data-i="back"></button><h1 data-i="medTitle"></h1><ul id="medlist"></ul></section>
+<section id="scam" class="screen"><button class="back" data-go="home" data-i="back"></button><h1 data-i="scamTitle"></h1>
+  <textarea id="scamtext" rows="4"></textarea><button id="scamgo" class="primary" data-i="scamBtn"></button><div id="scamres"></div></section>
+<section id="emergency" class="screen"><button class="back" data-go="home" data-i="back"></button><div id="count"></div><button id="cancel" class="primary" data-i="cancel"></button><ul id="emlog" class="log"></ul></section>
+<section id="guardian" class="screen"><button class="back" data-go="home" data-i="back"></button><h1 data-i="famTitle"></h1>
+  <div id="summary" class="card"></div>
+  <details class="card"><summary>⚙ Setup</summary>
+    <label data-i="lName"></label><input id="fName">
+    <label data-i="lLang"></label><select id="fLang"></select>
+    <label data-i="lMeds"></label><textarea id="fMeds" rows="3"></textarea>
+    <label data-i="lMusic"></label><select id="fMusic"><option value="youtube">YouTube</option><option value="ytmusic">YouTube Music</option><option value="spotify">Spotify</option></select>
+    <label><input type="checkbox" id="fLocal" style="width:auto"> <span data-i="lLocal"></span></label>
+    <label data-i="lG1"></label><input id="fG1"><label data-i="lG2"></label><input id="fG2">
+    <label data-i="lEm"></label><input id="fEm"><button id="fSave" class="primary" data-i="save"></button></details>
+  <h2 data-i="log"></h2><ul id="actlog" class="log"></ul></section>
+</main>
+<aside id="demo" hidden><b>Demo panel</b><div id="demoBtns"></div><button id="demoClose">✕</button></aside>
+<script type="module" src="js/app.js"></script>
+</body></html>

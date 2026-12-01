@@ -1,0 +1,14 @@
+services:
+  aasha-saathi:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # All optional. The app starts and runs in Demo Mode with none of them set.
+      GNANI_API_KEY: ${GNANI_API_KEY:-}
+      GNANI_BASE_URL: ${GNANI_BASE_URL:-https://api.vachana.ai}
+      GNANI_TIMEOUT_SECONDS: ${GNANI_TIMEOUT_SECONDS:-3}
+      GNANI_STT_MODEL: ${GNANI_STT_MODEL:-prisma-v3.0}
+      GNANI_TTS_MODEL: ${GNANI_TTS_MODEL:-timbre-v3.0}
+      GNANI_TTS_VOICE: ${GNANI_TTS_VOICE:-Lakshmi}
+    restart: unless-stopped

@@ -1,0 +1,24 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        BACKEND_URL: ${BACKEND_URL:-}
+    ports:
+      - "3000:80"
+
+  # Optional proxy:  docker compose --profile backend up --build
+  backend:
+    profiles: ["backend"]
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-claude-haiku-5-5}
+      GNANI_API_KEY: ${GNANI_API_KEY:-}
+      GNANI_STT_MODEL: ${GNANI_STT_MODEL:-prisma-v3.0}
+      GNANI_TTS_MODEL: ${GNANI_TTS_MODEL:-timbre-v2.5}
+      GNANI_TTS_VOICE: ${GNANI_TTS_VOICE:-Nalini}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000}
+      BACKEND_TOKEN: ${BACKEND_TOKEN:-}

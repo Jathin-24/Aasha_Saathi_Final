@@ -1,0 +1,64 @@
+@font-face { font-family: 'Noto Te'; src: url('assets/fonts/noto-sans-telugu-telugu-400-normal.woff2') format('woff2'); font-weight: 400; unicode-range: U+0C00-0C7F, U+200C-200D; }
+@font-face { font-family: 'Noto Te'; src: url('assets/fonts/noto-sans-telugu-telugu-700-normal.woff2') format('woff2'); font-weight: 700; unicode-range: U+0C00-0C7F, U+200C-200D; }
+@font-face { font-family: 'Noto Hi'; src: url('assets/fonts/noto-sans-devanagari-devanagari-400-normal.woff2') format('woff2'); font-weight: 400; unicode-range: U+0900-097F, U+200C-200D; }
+@font-face { font-family: 'Noto Hi'; src: url('assets/fonts/noto-sans-devanagari-devanagari-700-normal.woff2') format('woff2'); font-weight: 700; unicode-range: U+0900-097F, U+200C-200D; }
+:root { --teal:#176B67; --sage:#DCEBE3; --ivory:#FAF8F2; --white:#fff; --ink:#263238; --ok:#397A55; --warn:#D69B32; --danger:#C74747; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 22px/1.45 system-ui, 'Noto Te', 'Noto Hi', sans-serif; overflow-wrap: anywhere; }
+header { display: flex; align-items: center; gap: 12px; padding: 10px 16px; font-size: 28px; font-weight: 700; color: var(--teal); }
+#logo { border: 0; background: none; padding: 0; width: 56px; height: 56px; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#logo img { border-radius: 16px; pointer-events: none; }
+main, #banner, .demo-tag { max-width: 640px; margin-left: auto; margin-right: auto; }
+main { padding: 0 16px 40px; }
+.demo-tag { background: var(--warn); color: #1d1400; font-weight: 700; font-size: 18px; text-align: center; padding: 6px 16px; }
+#banner { font-size: 17px; padding: 0 16px; margin-top: 6px; }
+#caption { font-size: 30px; font-weight: 700; background: var(--white); border: 3px solid var(--teal); border-radius: 18px; padding: 14px 18px; margin: 12px 0 4px; }
+#caption:empty { display: none; }
+#status { min-height: 1.4em; margin: 4px 0; text-align: center; font-size: 28px; font-weight: 700; color: var(--teal); }
+#hint { margin: 0; font-size: 20px; color: #8a2b2b; }
+h1 { font-size: 34px; margin: 8px 0; } h2 { font-size: 26px; margin: 4px 0 8px; }
+.btn { display: block; width: 100%; min-height: 72px; margin: 10px 0; padding: 12px 18px; border: 3px solid var(--teal); border-radius: 18px; background: var(--teal); color: #fff; font: inherit; font-size: 28px; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+.btn.ghost { background: var(--white); color: var(--teal); }
+.btn.ok { background: var(--ok); border-color: var(--ok); }
+.btn.warn { background: var(--warn); border-color: var(--warn); color: #1d1400; }
+.btn.danger { background: #a83232; border-color: #a83232; color: #fff; }
+.btn.tall { min-height: 120px; }
+.btn.small { min-height: 48px; font-size: 19px; padding: 8px 12px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 4px solid #ffbf47; outline-offset: 2px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; } .row > * { flex: 1 1 140px; }
+#btn-taken, #btn-notyet { flex-basis: 100%; }
+.mic { display: block; margin: 24px auto 8px; width: 140px; height: 140px; border-radius: 50%; border: 8px solid var(--sage); background: var(--teal); color: #fff; font-size: 60px; cursor: pointer; }
+.mic.on, .mic-small.on { background: #a83232; }
+.mic.on { animation: pulse 1.4s infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 18px rgba(168,50,50,.18); } }
+@media (prefers-reduced-motion: reduce) { .mic.on { animation: none; } }
+.mic-label { text-align: center; font-size: 28px; font-weight: 700; }
+.card { background: var(--white); border: 2px solid var(--sage); border-radius: 18px; padding: 16px; margin: 12px 0; }
+ul.card, .card ul { padding-left: 36px; }
+.center { text-align: center; } .huge { font-size: 44px; font-weight: 700; margin: 4px; } .big { font-size: 34px; margin: 4px; }
+.verse { font-size: 28px; margin: 6px 0; } .note { font-size: 18px; }
+.badge { display: inline-block; background: var(--sage); border-radius: 12px; padding: 4px 14px; font-weight: 700; }
+.s-taken { background: var(--ok); color: #fff; } .s-missed { background: #a83232; color: #fff; }
+.risk-high { border: 6px solid var(--danger); } .risk-medium { border: 6px solid var(--warn); } .risk-unknown { border: 6px solid var(--teal); }
+.excerpt { font-size: 19px; }
+.count { font-size: 140px; font-weight: 700; text-align: center; color: #a83232; margin: 0; line-height: 1.1; }
+textarea, input, select { width: 100%; font: inherit; padding: 12px; border: 2px solid #6b7a80; border-radius: 12px; background: #fff; color: var(--ink); }
+label { display: block; margin: 10px 0; font-weight: 700; }
+label.check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; } label.check input { width: 32px; height: 32px; flex: none; }
+fieldset { border: 2px solid var(--sage); border-radius: 14px; margin: 10px 0; }
+.error { color: #8a2b2b; font-weight: 700; }
+.overlay { position: fixed; inset: 0; background: var(--ivory); overflow-y: auto; z-index: 10; }
+.sheet { max-width: 640px; margin: 0 auto; padding: 16px; }
+.demo-panel { max-width: 640px; margin: 0 auto 24px; padding: 14px 16px; background: #263238; color: #fff; border-radius: 16px; font-size: 17px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.demo-panel h2, .demo-panel p { width: 100%; margin: 0; }
+.demo-panel .btn { width: auto; flex: 1 1 180px; margin: 0; background: #fff; color: #263238; border-color: #fff; }
+.demo-panel p .btn { display: inline-block; min-width: 70px; margin-right: 8px; }
+@media (min-width: 1100px) {
+  .demo-open .demo-panel { position: fixed; right: 16px; top: 16px; width: 360px; max-height: calc(100vh - 32px); overflow: auto; z-index: 5; }
+  .demo-open main, .demo-open #banner, .demo-open .demo-tag { margin-left: max(16px, calc((100vw - 1040px) / 2)); }
+}
+/* During an emergency the controls come first, so Cancel is never below the fold. */
+main:has(#screen[data-screen='emergency']) { display: flex; flex-direction: column; }
+main:has(#screen[data-screen='emergency']) #screen { order: -1; }
+body:has(#countdown) :is(header, #banner, #screen h1) { display: none; }
+body:has(#countdown) .count { font-size: 110px; }

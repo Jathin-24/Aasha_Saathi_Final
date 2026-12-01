@@ -1,0 +1,6 @@
+flowchart LR
+  A[Audio] -->|device recogniser| BV[Browser vendor service]
+  A -->|only if key set| BE[Backend, not saved] --> GN[Gnani]
+  BV --> T[Transcript]
+  GN --> T
+  T --> P[Digits redacted] --> LS[(This device only)]

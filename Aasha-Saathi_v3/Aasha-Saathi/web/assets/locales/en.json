@@ -1,0 +1,291 @@
+{
+ "meta": {
+  "code": "en",
+  "name": "English",
+  "speech": "en-IN"
+ },
+ "strings": {
+  "appName": "Aasha Saathi",
+  "tagline": "Your voice companion, medicine reminder and safety helper.",
+  "greeting": "Good morning, {name}! How are you today?",
+  "moodGood": "I am happy to hear that. I am here whenever you need me.",
+  "moodLow": "I am with you. Would you like a bhajan, or would you like to talk?",
+  "moodUnwell": "I am sorry you are not well. Please rest and tell your family or doctor. For chest pain or breathing trouble, say help now.",
+  "chat1": "Tell me, what is on your mind today?",
+  "chat2": "I am listening. Who did you speak with recently?",
+  "chat3": "Thank you for sharing. Would you like to call someone in your family today?",
+  "medReminder": "It is time for your {medicine} tablet. Have you taken it?",
+  "medTaken": "Good. I have noted that you said you took your {medicine} tablet.",
+  "medNotYet": "All right. Please take it as your doctor advised. I will ask once more soon.",
+  "medMissed": "I could not confirm your {medicine} tablet. In demo mode, I have recorded a notice to your family.",
+  "medNone": "There is no medicine waiting for confirmation now.",
+  "scamAsk": "Please read the message to me.",
+  "scamWarn": "Be careful! This looks like a scam message. Do not tap any link. Do not share any OTP or password.",
+  "scamUnsure": "I found no known warning signs, but I cannot be sure it is safe. Ask your family before you act.",
+  "emAsk": "Is it happening now? Please say yes or no.",
+  "emCountdown": "Alerting your family in five seconds. If you are okay, tap the big green button.",
+  "emSent": "Demo only. No real call or message was sent. In real danger, call 112 now.",
+  "emCancelled": "All right, I have cancelled it. If you feel worse, say help.",
+  "playing": "Here is a sample for you. Another one after this?",
+  "stopped": "I have stopped it.",
+  "unclear": "I couldn't hear you clearly, please say it again.",
+  "menu": "Say one for medicine, two for music, three for help.",
+  "confirm": "Did you mean: {what}? Say yes or no.",
+  "cancelled": "All right. Tell me what you need.",
+  "silence": "I am here. Tap the big button when you wish to speak.",
+  "fallbackHelp": "You can ask about medicine or music, say check this message, or say help.",
+  "slow": "Internet is slow, I am still here.",
+  "noMic": "Voice input is not available here. Use the buttons, or open this app in Chrome.",
+  "intent_taken": "you took your medicine",
+  "intent_not_taken": "you have not taken it",
+  "intent_music": "play devotional music",
+  "intent_chalisa": "Hanuman Chalisa",
+  "intent_gita": "a Gita verse",
+  "intent_quran": "a Quran passage",
+  "intent_check": "check a message",
+  "intent_greeting": "a greeting",
+  "intent_other": "what you just said",
+  "tapToSpeak": "Tap to speak",
+  "listening": "Listening…",
+  "speaking": "Speaking…",
+  "working": "Please wait…",
+  "stopListening": "Stop listening",
+  "demoMode": "DEMO MODE: calls and messages are simulated",
+  "keyMissing": "Gnani key not set. Using this device's voice.",
+  "offline": "Offline. Reminders and safety checks still work while this app is open.",
+  "medicineTitle": "Medicine Reminder",
+  "scamTitle": "Scam Check",
+  "emergencyTitle": "Emergency",
+  "dashboardTitle": "Guardian Dashboard",
+  "yes": "Yes",
+  "no": "No",
+  "takenBtn": "Yes, taken",
+  "notYetBtn": "Not yet",
+  "cancel": "CANCEL, I am okay",
+  "home": "Home",
+  "call112": "Call 112 (real call)",
+  "pasteHint": "Or paste a message here",
+  "checkBtn": "Check message",
+  "risk_high": "High risk",
+  "risk_medium": "Be careful",
+  "risk_unknown": "No known signs. Not proof of safety.",
+  "reason_otp": "Mentions OTP",
+  "reason_kyc": "Asks for KYC update",
+  "reason_blocked": "Threatens account block",
+  "reason_lottery": "Lottery or prize claim",
+  "reason_shortlink": "Shortened link",
+  "reason_credentials": "Asks for bank details",
+  "reason_payment": "Asks for urgent money",
+  "reason_remote": "Asks to install a remote access app",
+  "playBtn": "Play",
+  "pauseBtn": "Pause",
+  "stopBtn": "Stop",
+  "sampleNote": "Sample text with a plain demo tone. This is not a recitation.",
+  "quranNote": "Text only. No music is played with it.",
+  "setupTitle": "Family setup",
+  "elderName": "Elder's name",
+  "language": "Language",
+  "medicines": "Medicines and times",
+  "medName": "Medicine name",
+  "category": "Type (optional)",
+  "addMedicine": "Add medicine",
+  "remove": "Remove",
+  "guardian1": "Guardian 1 phone",
+  "guardian2": "Guardian 2 phone",
+  "emergencyNumber": "Emergency number",
+  "consent": "The elder agrees to save this on this device, and to demo notices to guardians for emergencies, scam alerts and missed doses.",
+  "save": "Save and start",
+  "useDemo": "Use sample demo data",
+  "setupError": "Please fill the name, valid phone numbers, each medicine and time, and tick the consent box.",
+  "sampleBadge": "Sample data, not a real person",
+  "editSetup": "Edit setup",
+  "clearData": "Delete all data",
+  "summary": "Today's summary",
+  "summaryLine": "Medicines: {taken} reported taken, {missed} missed. Mood: {mood}. Scam alerts: {scams}. Emergency alerts: {emergencies}.",
+  "schedule": "Medicine schedule (daily)",
+  "doses": "Dose history",
+  "moods": "Mood",
+  "scams": "Scam alerts",
+  "emergencies": "Emergency events",
+  "activity": "Demo activity log",
+  "lastActivity": "Last activity",
+  "none": "Nothing recorded yet",
+  "status_pending": "Pending",
+  "status_taken": "Reported taken",
+  "status_missed": "Missed / unconfirmed",
+  "status_not_yet": "Not yet",
+  "status_cancelled": "Cancelled",
+  "status_alerted": "Alert simulated",
+  "mood_good": "Good",
+  "mood_low": "Low",
+  "mood_unwell": "Unwell",
+  "testReminder": "Start a reminder now",
+  "allowNotify": "Allow notifications"
+ },
+ "keywords": {
+  "greeting": [
+   "good morning",
+   "good evening",
+   "good night",
+   "hello",
+   "namaste"
+  ],
+  "yes": [
+   "yes",
+   "yeah",
+   "yep",
+   "ok",
+   "okay"
+  ],
+  "no": [
+   "no",
+   "nope",
+   "not now",
+   "cancel",
+   "stop"
+  ],
+  "taken": [
+   "taken",
+   "i took",
+   "took it",
+   "i have taken",
+   "had my tablet"
+  ],
+  "not_taken": [
+   "not taken",
+   "not yet",
+   "didn't take",
+   "did not take",
+   "haven't taken",
+   "have not taken",
+   "forgot"
+  ],
+  "mood_good": [
+   "i am good",
+   "i'm good",
+   "i am fine",
+   "i'm fine",
+   "doing well",
+   "feeling good",
+   "happy",
+   "fine",
+   "good"
+  ],
+  "mood_low": [
+   "tired",
+   "alone",
+   "lonely",
+   "sad",
+   "bored",
+   "miss my",
+   "not happy",
+   "not good"
+  ],
+  "mood_unwell": [
+   "unwell",
+   "not well",
+   "sick",
+   "fever",
+   "headache",
+   "weak",
+   "body pain",
+   "knee pain"
+  ],
+  "em_chest": [
+   "chest pain",
+   "pain in my chest",
+   "chest is hurting"
+  ],
+  "em_dizzy": [
+   "dizzy",
+   "dizziness",
+   "head is spinning"
+  ],
+  "em_fall": [
+   "fell down",
+   "i have fallen",
+   "i fell down"
+  ],
+  "em_breath": [
+   "can't breathe",
+   "cannot breathe",
+   "breathing problem",
+   "short of breath"
+  ],
+  "em_speech": [
+   "slurred speech",
+   "can't speak properly"
+  ],
+  "em_help": [
+   "help me",
+   "emergency",
+   "help"
+  ],
+  "check": [
+   "check this message",
+   "check message",
+   "check this",
+   "is this a scam"
+  ],
+  "chalisa": [
+   "hanuman chalisa",
+   "chalisa"
+  ],
+  "gita": [
+   "gita",
+   "geeta"
+  ],
+  "quran": [
+   "quran",
+   "koran"
+  ],
+  "music": [
+   "music",
+   "bhajan",
+   "song",
+   "devotional"
+  ],
+  "stop_audio": [
+   "stop music",
+   "stop audio",
+   "stop the song",
+   "stop"
+  ],
+  "another": [
+   "another one",
+   "another",
+   "one more",
+   "next one"
+  ],
+  "chat": [
+   "talk",
+   "chat"
+  ],
+  "med_word": [
+   "medicine",
+   "tablet",
+   "pill"
+  ],
+  "one": [
+   "one",
+   "1"
+  ],
+  "two": [
+   "two",
+   "2"
+  ],
+  "three": [
+   "three",
+   "3"
+  ],
+  "chest_part": [
+   "chest"
+  ],
+  "pain_word": [
+   "pain",
+   "paining",
+   "hurts",
+   "hurting"
+  ]
+ }
+}

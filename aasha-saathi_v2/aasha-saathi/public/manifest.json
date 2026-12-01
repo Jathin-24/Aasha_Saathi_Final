@@ -1,0 +1,1 @@
+{"name":"Aasha Saathi","short_name":"Aasha","start_url":"/","display":"standalone","background_color":"#FFF8EC","theme_color":"#C2410C","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}],"share_target":{"action":"/","method":"GET","params":{"text":"text"}}}

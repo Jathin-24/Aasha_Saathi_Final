@@ -1,0 +1,11 @@
+{
+  "name": "aasha-saathi", "version": "0.2.0", "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "gen:demo": "node scripts/gen-demo.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

@@ -1,0 +1,8 @@
+flowchart LR
+  E[Elder] --> UI[Web app: 5 screens]
+  UI --> R[VoiceRouter]
+  R --> D[Device speech]
+  R --> M[Demo provider]
+  R --> G[Gnani provider] --> API[FastAPI /api] --> V[(Gnani Vachana API)]
+  UI --> C[Controller] --> N[Keyword and scam rules]
+  C --> S[(Store: localStorage)] --> DB[Guardian dashboard]

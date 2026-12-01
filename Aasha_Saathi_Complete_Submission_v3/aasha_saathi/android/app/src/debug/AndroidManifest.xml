@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Debug only: allows a local backend over http. -->
+    <application android:usesCleartextTraffic="true"/>
+</manifest>

@@ -1,0 +1,9 @@
+[
+ {"id":"greet","en":"Aasha, good morning","hi":"आशा, सुप्रभात","te":"ఆశా, శుభోదయం"},
+ {"id":"mood","en":"I feel tired and alone","hi":"मैं थकी हुई और अकेली हूँ","te":"నాకు అలసటగా, ఒంటరిగా ఉంది"},
+ {"id":"no","en":"no","hi":"नहीं","te":"లేదు"},
+ {"id":"taken","en":"Yes, taken","hi":"हाँ, खा ली","te":"అవును, వేసుకున్నాను"},
+ {"id":"scam","en":"check this message: Your account is blocked. Complete KYC at bit.ly/x1 and share OTP","hi":"मैसेज चेक: आपका खाता बंद है, KYC के लिए bit.ly/x1 पर क्लिक करें और OTP बताएं","te":"మెసేజ్ చెక్: మీ ఖాతా బ్లాక్ అయింది, bit.ly/x1 లింక్ నొక్కి OTP చెప్పండి"},
+ {"id":"chest","en":"I have chest pain","hi":"मुझे सीने में दर्द है","te":"నాకు ఛాతీ నొప్పి ఉంది"},
+ {"id":"yes","en":"yes","hi":"हाँ","te":"అవును"}
+]

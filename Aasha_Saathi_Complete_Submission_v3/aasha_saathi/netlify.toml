@@ -1,0 +1,8 @@
+# For drag-and-drop or CLI deploys of a locally built build/web folder.
+[build]
+  publish = "build/web"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

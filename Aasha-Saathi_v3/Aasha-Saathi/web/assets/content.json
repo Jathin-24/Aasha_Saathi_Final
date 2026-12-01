@@ -1,0 +1,6 @@
+{
+ "bhajan": {"title": "Sample bhajan (original)", "audio": "assets/audio/sample-a.wav", "lines": ["Morning light and a quiet heart,", "With gratitude the day we start."], "note": "sampleNote"},
+ "chalisa": {"title": "हनुमान चालीसा — गोस्वामी तुलसीदास", "audio": "assets/audio/sample-b.wav", "lang": "hi", "lines": ["जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥", "राम दूत अतुलित बल धामा। अंजनि पुत्र पवनसुत नामा॥"], "note": "sampleNote"},
+ "gita": {"title": "भगवद्गीता 2.47", "audio": "assets/audio/sample-a.wav", "lang": "sa", "lines": ["कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।", "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥"], "note": "sampleNote"},
+ "quran": {"title": "القرآن — سورة الإخلاص (112)", "audio": null, "lang": "ar", "dir": "rtl", "lines": ["قُلْ هُوَ اللَّهُ أَحَدٌ", "اللَّهُ الصَّمَدُ", "لَمْ يَلِدْ وَلَمْ يُولَدْ", "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ"], "note": "quranNote"}
+}

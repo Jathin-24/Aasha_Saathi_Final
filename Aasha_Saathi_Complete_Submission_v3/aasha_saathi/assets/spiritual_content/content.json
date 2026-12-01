@@ -1,0 +1,21 @@
+{
+  "notice": "Scripture excerpts are centuries-old public-domain texts. Meanings and the peaceful readings were written for this project. Have a fluent reader verify all texts and translations before a pilot.",
+  "items": [
+    {"id":"hanuman-opening","kind":"hanuman","source":"Hanuman Chalisa (Goswami Tulsidas, 16th century), opening chaupais only",
+     "title":{"en":"Hanuman Chalisa (opening verses)","hi":"हनुमान चालीसा (आरंभिक चौपाइयाँ)","te":"హనుమాన్ చాలీసా (ప్రారంభ చౌపాయిలు)"},
+     "text":"जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥\nराम दूत अतुलित बल धामा।\nअंजनि पुत्र पवनसुत नामा॥",
+     "meaning":{"en":"Victory to Hanuman, ocean of wisdom and virtue, known in all three worlds. You are Rama's messenger, a home of matchless strength, called the son of Anjani and of the Wind.","hi":"ज्ञान और गुणों के सागर, तीनों लोकों में प्रसिद्ध हनुमान जी की जय। आप राम के दूत, अतुल बल के धाम, अंजनी पुत्र और पवनसुत कहलाते हैं।","te":"జ్ఞానం, సద్గుణాల సముద్రం, మూడు లోకాలలో ప్రసిద్ధుడైన హనుమంతునికి జయం. మీరు రాముని దూత, సాటిలేని బలానికి నిలయం, అంజనీ పుత్రుడు, వాయుపుత్రుడు."}},
+    {"id":"gita-2-47","kind":"gita","source":"Bhagavad Gita 2.47",
+     "title":{"en":"Bhagavad Gita 2.47","hi":"भगवद्गीता 2.47","te":"భగవద్గీత 2.47"},
+     "text":"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+     "meaning":{"en":"Your claim is to your work alone, never to its fruits. Do not act only for reward, and do not cling to doing nothing.","hi":"आपका अधिकार केवल कर्म करने में है, उसके फल में कभी नहीं। फल के लिए ही कर्म न करें और कर्म न करने से भी लगाव न रखें।","te":"కర్మ చేయడంలోనే మీకు అధికారం ఉంది, దాని ఫలంపై కాదు. ఫలం కోసమే పని చేయవద్దు, పని మానడంపై కూడా ఆసక్తి పెంచుకోవద్దు."}},
+    {"id":"gita-6-5","kind":"gita","source":"Bhagavad Gita 6.5",
+     "title":{"en":"Bhagavad Gita 6.5","hi":"भगवद्गीता 6.5","te":"భగవద్గీత 6.5"},
+     "text":"उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+     "meaning":{"en":"Lift yourself by your own mind and do not let yourself sink. The self can be its own friend, and also its own enemy.","hi":"अपने द्वारा अपना उद्धार करें, स्वयं को गिरने न दें। मनुष्य स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु।","te":"మిమ్మల్ని మీరే ఉద్ధరించుకోండి, కుంగిపోనివ్వకండి. మనిషికి తానే మిత్రుడు, తానే శత్రువు."}},
+    {"id":"peace-breath","kind":"peaceful","source":"Written for Aasha Saathi",
+     "title":{"en":"A quiet moment","hi":"शांति का एक पल","te":"ప్రశాంతమైన క్షణం"},
+     "text":"",
+     "meaning":{"en":"Sit comfortably. Breathe in gently, and breathe out slowly. Remember one person who has been kind to you. Let that warm thought stay with you for a while.","hi":"आराम से बैठिए। धीरे से साँस लीजिए और धीरे से छोड़िए। किसी ऐसे व्यक्ति को याद कीजिए जिसने आपसे स्नेह किया हो। उस प्यारी याद को थोड़ी देर साथ रहने दीजिए।","te":"హాయిగా కూర్చోండి. నెమ్మదిగా ఊపిరి పీల్చి, నెమ్మదిగా వదలండి. మీ పట్ల ప్రేమ చూపిన ఒకరిని గుర్తు చేసుకోండి. ఆ మధురమైన జ్ఞాపకాన్ని కాసేపు మీతో ఉండనివ్వండి."}}
+  ]
+}

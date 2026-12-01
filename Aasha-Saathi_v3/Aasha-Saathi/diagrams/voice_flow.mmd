@@ -1,0 +1,11 @@
+flowchart TD
+  I[Speech / injected / shared text] --> SH{Shared or pasted?}
+  SH -- yes --> SC[Scan only]
+  SH -- no --> EM{Danger phrase?}
+  EM -- yes --> Q[Emergency question]
+  EM -- no --> CF{Confidence}
+  CF -- "below 0.50" --> RP[Repeat, then 1-2-3 menu]
+  CF -- "0.50 to 0.75" --> CN[Confirm yes/no]
+  CF -- "above 0.75 or no score" --> IN[Intent]
+  CN -- yes --> IN
+  IN --> ACT[Act, store, speak, caption]
